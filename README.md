@@ -28,4 +28,4 @@ Instead of standard DC motors, this system used **Pneumatic Cylinders** for high
 * **End-Effector:** Vacuum or Mechanical Gripper
 
 
-*Note: Due to the physical/proprietary nature of this project, the source code and schematics are not hosted in this repository. This documentation serves as an overview of the system architecture and engineering logic.*# Industrial-Automated-Sorting-System-PLC-SCADA-
+*Note: Due to the physical/proprietary nature of this project, the source code and schematics are not hosted in this repository. This documentation serves as an overview of the system architecture and engineering logic.*
